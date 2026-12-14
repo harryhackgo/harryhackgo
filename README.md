@@ -1,4 +1,4 @@
-# Hi, I'm Asadullo Muxtorov
+# Hi, I'm Asadullo Yusupov
 
 ### Full-Stack Software Developer | Geospatial Technology & Product Development
 
